@@ -293,26 +293,3 @@ PhonePe-Transaction-Analytics-Dashboard
 │
 └── README.md
 ```
-
-# 👨‍💻 About Me
-
-Hi, I'm **Akash Gahlot** 👋
-
-I'm an aspiring **Business Analyst** passionate about transforming data into actionable insights through interactive dashboards, business intelligence, and data storytelling.
-
-### Connect with me
-
-- 💼 LinkedIn: ([https://www.linkedin.com/in/akash-gahlot-b8465736a/](https://www.linkedin.com/in/akash-gahlot-b8465736a/))
-- 📧 Email: [Akashgahlot0411@gmail.com](mailto\:Akashgahlot0411@gmail.com)
-
----
-
-# ⭐ If you found this project helpful...
-
-Consider giving it a **⭐ Star** on GitHub.
-
-It motivates me to build and share more Business Intelligence and Data Analytics projects.
-
----
-
-
